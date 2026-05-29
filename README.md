@@ -68,42 +68,21 @@ code/
 
 The main screen displays the emotion grid and a delete button. Tapping an emotion stores a new log entry in the local database.
 
+<img width="226" height="501" alt="1" src="https://github.com/user-attachments/assets/82633423-0eb6-43c0-a795-e5d1dc5b8a2c" />
+
+
 ### Logs
 
 The logs screen shows every saved emotion entry in a vertical list, sorted newest first.
+
+<img width="224" height="500" alt="2" src="https://github.com/user-attachments/assets/2612a231-8644-4608-9fc7-e0f16f465af2" />
+
 
 ### Summary
 
 The summary screen aggregates today's logs by emotion and shows the count for each one.
 
-## Getting Started
-
-### Prerequisites
-
-- Android Studio
-- JDK 11 or compatible
-- Android SDK 36 installed through Android Studio
-
-### Run in Android Studio
-
-1. Open the `code` folder as the project root.
-2. Let Gradle sync finish.
-3. Select an emulator or connected Android device.
-4. Click Run to install and launch the app.
-
-### Run from the command line
-
-From the `code` directory:
-
-```bash
-./gradlew assembleDebug
-```
-
-On Windows PowerShell:
-
-```powershell
-.\gradlew.bat assembleDebug
-```
+<img width="225" height="498" alt="3" src="https://github.com/user-attachments/assets/460463d8-5d45-402e-a5d5-f852e73c4bb0" />
 
 ## How It Works
 
@@ -121,14 +100,3 @@ The app stores emotion entries in a local Room database table named `emotion_log
 - `emotionName`
 - `emoji`
 - `timestamp`
-
-## Future Improvements
-
-- Add editing or pinning for individual logs.
-- Add date-range filtering for history and summary views.
-- Replace background threads with a more modern asynchronous approach such as coroutines or executors.
-- Add charts or richer analytics for longer-term emotion trends.
-
-## License
-
-No license has been specified yet. Add one before publishing the repository publicly.
